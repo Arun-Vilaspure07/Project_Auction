@@ -1,0 +1,14 @@
+<%@page import="java.sql.*"%>
+<%@page import="db.DB"%>
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Project Allocation And Auction Community System Through Online</title>
+  <link rel="stylesheet" href="css/bg1.css">
+  <link rel='stylesheet prefetch' href='css/bg2.css'>
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="icon" type="image/png" href="images/Icon.ico"/>
+      <!--This is Header red color Style only-->
+      <link href="css/header.css" rel="stylesheet" type="text/css"/>
+      <link rel="stylesheet" href="css/header1.css">

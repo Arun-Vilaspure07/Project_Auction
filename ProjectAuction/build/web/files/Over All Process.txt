@@ -1,0 +1,65 @@
+Food Recommendation System using SVM Classification .
+
+This Project has two modules,
+
+1. Admin
+
+Login-->Admin can directly login to the application.
+	After login, admin has to add all the restaurant informations into this application
+Upload Dataset--> In this project, we have used restaurants dataset, Now i am going to upload this dataset.
+	Dataset has been uploaded,
+View Restaurants--> Now Added restaurants can be shown here.
+		location of the restaurant will be shown in graph.
+		If admin wants to remove the service means, he can remove from the application.
+
+2. User
+
+Register--> Firstly user needs to register with all details,
+Login--> Then Login with username and Password.
+Search Restaurants-->
+	In this project, we have two type of search
+	1. By giving only the locatiion
+	2. Price, Cuisine type, location 
+
+First Search: 
+
+In 1st search, user needs give the location and they can search for particular location.
+	In this search, Feedback of restaurants also taken in account. Based Upon the feedback it recommend the 
+	restaurants.
+	These are the restaurants available in velachery..Top most restaurant is Chillis american grill bar
+	Because it has good feedback on comparing to other restaurants.
+	Here user can choose any restaurant and order food with price.
+	My Booked Items are added to cart.
+CarT: Here i have make payment by using my card informations
+	After payment, the confirmation is generated to user's mail id.
+Rating: here user can give feedback for restaurant
+
+Second Search:
+
+Here we have to give 3 attributes to search the best restaurant
+ 1.price
+2. Cuisine type
+3. Location
+For second search we have used SVM classifications
+In second search--> SVM algorithm will give high priority to the restaurant which has veg and non veg type, 
+delivery, and then feedback, price, cuisine type.
+Here also user can choose the restaurant and book foods and confirmation mail also sent.
+
+This is the easy application order food by choosing the best restaurants.
+
+Thanks for watching this Video
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

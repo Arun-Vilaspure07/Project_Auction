@@ -1,0 +1,9 @@
+String pr_rat=(String)session.getAttribute("pr");
+String pr_ran=(String)session.getAttribute("prange");
+
+
+String z_rat=(String)session.getAttribute("zr");
+String z_ran=(String)session.getAttribute("zrange");
+
+String pix_rat=(String)session.getAttribute("pixr");
+String pix_ran=(String)session.getAttribute("pixrange");

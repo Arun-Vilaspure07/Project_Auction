@@ -1,0 +1,49 @@
+Data analytics(Data mining)
+
+ 
+
+This is a project for Analysis of all the apps in the playstore.The objectives of the project are as follows:
+
+ 
+
+To use regression analysis
+
+To use K means clustering for forming 3 clusters
+
+To use naive bayes or any classification technique to predict the app's success from most installs
+
+ 
+
+U can also suggest me any other objectives
+
+The dataset is attached
+
+ 
+
+ 
+
+Respected mam,
+
+ 
+
+Regarding my in house project,i have my first review with you on friday,23rd august,2019. I have planned to do my project on data analytics domain.Since I am undergoing an internship at Intel,initially i planned to work on the dataset that i use in the company.But as per the current situation,it is not possible.
+
+  So,I have planned to do an independent project on Analysis of all the apps in the play store. I had also acquired the dataset from a valid source in internet and I have attached it for your kind perusal.The following are the objectives of the project:
+
+ 
+
+1)      To predict the apps success on the google play store using decision tree.(k nearest neighbor more efficient)
+
+2)      To analyze the rating of the apps using regression analysis.
+
+3)      Using k means algorithm to classify or cluster the apps into 3 groups
+
+4)      Sentimental analysis using artificial neural networks.
+
+ 
+
+Therefore,seeking for your approval for the above mentioned project and objectives and if any changes required.
+
+ 
+
+Thanking you.

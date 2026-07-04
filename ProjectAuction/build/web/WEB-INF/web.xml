@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app id="WebApp_ID" version="2.5" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+    <display-name>RemoteDebug</display-name>
+    <filter>
+        <filter-name>UrlRewriteFilter</filter-name>
+        <filter-class>org.tuckey.web.filters.urlrewrite.UrlRewriteFilter</filter-class>
+        <!-- you can change status path so that it does not
+	    conflict with your installed apps (note, defaults
+	    to /rewrite-status) note, must start with / -->
+        <init-param>
+            <param-name>statusPath</param-name>
+            <param-value>/status</param-value>
+        </init-param>
+        <!-- you can disable status page if desired
+	    can be: true, false (default true) -->
+        <init-param>
+            <param-name>statusEnabled</param-name>
+            <param-value>true</param-value>
+        </init-param>
+        <!-- you may want to allow more hosts to look at the status page
+	    statusEnabledOnHosts is a comma delimited list of hosts, * can
+	    be used as a wildcard (defaults to "localhost, local, 127.0.0.1") -->
+        <init-param>
+            <param-name>statusEnabledOnHosts</param-name>
+            <param-value>localhost</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>UrlRewriteFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+        <dispatcher>REQUEST</dispatcher>
+        <dispatcher>FORWARD</dispatcher>
+    </filter-mapping>
+    <servlet>
+        <servlet-name>compile</servlet-name>
+        <servlet-class>dynamiccompile.DynamicCompileServlet</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>User</servlet-name>
+        <servlet-class>enroll.User</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Register</servlet-name>
+        <servlet-class>enroll.Register</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Admin</servlet-name>
+        <servlet-class>enroll.Admin</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Doctor</servlet-name>
+        <servlet-class>enroll.Doctor</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Accept</servlet-name>
+        <servlet-class>enroll.Accept</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>Reject</servlet-name>
+        <servlet-class>enroll.Reject</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ProStatus_Update</servlet-name>
+        <servlet-class>enroll.ProStatus_Update</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>User</servlet-name>
+        <url-pattern>/User</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Register</servlet-name>
+        <url-pattern>/Register</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Admin</servlet-name>
+        <url-pattern>/Admin</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Doctor</servlet-name>
+        <url-pattern>/Doctor</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>compile</servlet-name>
+        <url-pattern>/compile</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+    <servlet-mapping>
+        <servlet-name>Accept</servlet-name>
+        <url-pattern>/Accept</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>Reject</servlet-name>
+        <url-pattern>/Reject</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ProStatus_Update</servlet-name>
+        <url-pattern>/ProStatus_Update</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            300
+        </session-timeout>
+    </session-config>
+</web-app>
