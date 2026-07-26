@@ -19,11 +19,11 @@ public class DB
         try 
         {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            con=DriverManager.getConnection("jdbc:mysql://localhost/Project_Feature_Bugs","root","root123");
+            con=DriverManager.getConnection("jdbc:mysql://localhost:3306/project_feature_bugs?useSSL=false&serverTimezone=UTC","root","root123");
         }
         catch (ClassNotFoundException | SQLException e) 
         { 
-            System.out.println(e);
+            e.printStackTrace();
         }
         return con;
     }

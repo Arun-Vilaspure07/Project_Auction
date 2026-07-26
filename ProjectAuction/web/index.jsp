@@ -61,7 +61,7 @@
                             <a href="index.jsp">Home</a>
                             <a href="Employee.jsp">User</a>
                             <a href="Register.jsp">Register</a>
-                            <a href="Manager.jsp">Admin</a>
+                            <a href="ManagerHome.jsp">Admin</a>
                             <a href="Review.jsp">Reviewer</a>
                         </nav>
                     </div>

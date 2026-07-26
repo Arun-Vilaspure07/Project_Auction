@@ -49,7 +49,7 @@
                     <a href="Communication.jsp"><i class="fa fa-fw fa-file-o"></i>Communication</a>
                 </li>
                 <li>
-                    <a href="Assign_Bugs.jsp"><i class="fa fa-fw fa-file-o"></i>Project Feature Preview</a>
+                    <a href="Assign.jsp"><i class="fa fa-fw fa-file-o"></i>Project Feature Preview</a>
                 </li>
                 <li>
                     <a href="Bug_Status.jsp"><i class="fa fa-fw fa-file-o"></i>Defects Status</a>
@@ -112,7 +112,10 @@
                         <td>
                             <select name="type">
                                 <%
-                                    PreparedStatement query=new DB().Con().prepareStatement("SELECT projects.id, features.pro_id, projects.project_name FROM features INNER JOIN projects ON projects.id=features.pro_id GROUP BY project_name ");
+                                   PreparedStatement query = new DB().Con().prepareStatement(
+"SELECT DISTINCT projects.id, projects.project_name " +
+"FROM projects " +
+"ORDER BY projects.project_name");
                                     ResultSet rs=query.executeQuery();
                                     String pro_id="",pro_name="";
                                     while(rs.next())

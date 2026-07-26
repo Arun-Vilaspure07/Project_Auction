@@ -39,7 +39,7 @@
                 </li>
 
                 <li>
-                    <a href="Assign_Bugs.jsp"><i class="fa fa-fw fa-file-o"></i>Project Feature Preview</a>
+                    <a href="Assign.jsp"><i class="fa fa-fw fa-file-o"></i>Project Feature Preview</a>
                 </li>
                 <li>
                     <a href="Bug_Status.jsp"><i class="fa fa-fw fa-file-o"></i>Defects Status</a>
